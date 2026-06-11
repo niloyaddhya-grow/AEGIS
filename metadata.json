@@ -1,0 +1,11 @@
+{
+  "name": "Myraa",
+  "description": "A live-voice real-time AI assistant with screen-sharing.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
